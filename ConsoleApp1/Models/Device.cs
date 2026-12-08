@@ -7,13 +7,11 @@
     {
         get { return _id; }
     }
-    public DeviceType DeviceType { get; private set; }
     public bool isOn { get; set; }
     
-    public Device(string name,DeviceType type = DeviceType.Device)
+    public Device(string name)
     {
         Name = name;
-        DeviceType = type;
         isOn = false;
         _id = next_id++;
     }
