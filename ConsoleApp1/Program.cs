@@ -1,11 +1,8 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddSingleton<IDeviceRepository,DeviceRepository>();
+
 var app = builder.Build();
-
-Device lamp1 = new Device("Salon",DeviceType.Light);
-List<Device> devices = new List<Device>();
-devices.Add(lamp1);
-
-app.MapGet("/devices",() => devices);
+app.MapGet("/devices", (IDeviceRepository repository) =>  repository.GetAll());
 app.Run();
