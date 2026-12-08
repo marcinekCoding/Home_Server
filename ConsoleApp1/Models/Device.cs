@@ -6,10 +6,10 @@
     {
         get { return _id; }
     }
-    public Type type { get; private set; }
+    public DeviceType DeviceType { get; private set; }
     public bool isOn { get; set; }
     
-    public Device(string name,Type? type = null)
+    public Device(string name,DeviceType? type = null)
     {
         Name = name;
         type = type;
