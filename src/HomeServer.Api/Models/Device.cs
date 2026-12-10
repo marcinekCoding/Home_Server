@@ -1,4 +1,6 @@
-﻿public class Device : IDevice
+﻿namespace HomeServer.Api.Models;
+
+public class Device : IDevice
 {
     public static int next_id = 1;
     public string Name { get; set; }

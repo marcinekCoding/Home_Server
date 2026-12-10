@@ -1,4 +1,8 @@
-﻿[DeviceInfo("Thermometer")]
+﻿using HomeServer.Api.Attributes;
+
+namespace HomeServer.Api.Models;
+
+[DeviceInfo("Thermometer")]
 public class Thermometer : Device
 {
     private float _temperature;

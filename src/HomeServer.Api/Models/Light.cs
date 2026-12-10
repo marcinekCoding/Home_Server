@@ -1,4 +1,8 @@
-﻿[DeviceInfo("Light")]
+﻿using HomeServer.Api.Attributes;
+
+namespace HomeServer.Api.Models;
+
+[DeviceInfo("Light")]
 public class Light : Device
 {
     private int _brightness;

@@ -1,4 +1,6 @@
-﻿public interface IDevice
+﻿namespace HomeServer.Api.Models;
+
+public interface IDevice
 {
     string Name { get; }
     int Id { get; }

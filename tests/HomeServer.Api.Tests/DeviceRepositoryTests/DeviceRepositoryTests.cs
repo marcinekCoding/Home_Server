@@ -1,7 +1,9 @@
-﻿namespace Testy;
+﻿using HomeServer.Api.Repositories;
+
+namespace Testy.DeviceRepositoryTests;
 
 [TestClass]
-public sealed class Test1
+public sealed class DeviceRepositoryTests
 {
     [TestMethod]
     public void GetAll_contains_Salon()
